@@ -1,11 +1,14 @@
 # HR EMPLOYEE ATTRITION ANALYSIS 
 So why do people actually quit? That's the whole question behind this one. I took IBM's HR Analytics dataset (1,470 employees) and pulled it apart in Excel, Power BI, SQL, and Python to see what the data actually says.
 
-## ABOUT THE DATA
+## PROJECT OVERVIEW
 
 IBM HR Analytics Employee Attrition & Performance dataset. 1,470 employees, over 35 columns — age, department, income, satisfaction scores, whether they left or not, all of it.
 
-It came in pretty clean, no duplicates or missing values, so most of the cleaning work was really about making the data readable. A lot of the columns were just numbers standing in for categories (like JobSatisfaction = 3 instead of "High"), so I mapped those to actual labels. Also bucketed things like age, tenure, and commute distance into ranges instead of leaving them as raw numbers — way easier to spot a pattern in "18-25 vs 56+" than in a hundred individual ages.
+It came in pretty clean, no duplicates or missing values, so most of the cleaning work was really about making the data readable. Analyzed employee level data to investigate patterns in attrition across different employee Age group, departments, role at company, distance from home, years at company, marital status, and a few other relevant factors. Used data cleaning, exploratory analysis, segmentation and visualization to compare employees who left with those who remained and identify patterns associated with employee attrition. 
+
+   Created analytical groupings for continuous variables such as Age and Distance from home to improve interpretability. And some columns were just numbers standing in for categories, like Job satisfaction =  3 instead of “High” so I mapped those to actual labels. Making my analysis way easier to read and interpret. 
+
 
 ## KEY METRICS
 | METRICS | VALUE|
