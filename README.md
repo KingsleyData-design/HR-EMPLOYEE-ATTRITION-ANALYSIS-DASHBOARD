@@ -16,6 +16,7 @@ It came in pretty clean, no duplicates or missing values, so most of the cleanin
 | **Total Employees** | **1,470** |
 | **Average Monthly Income** | **$6,503** |
 | **Attrition Rate** | **16.1%** |
+| **Retention Rate** | **83.88%** | 
 
 ## INSIGHTS — What the data actually says?
 
